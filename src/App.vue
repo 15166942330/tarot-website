@@ -1,13 +1,22 @@
 <script setup lang="ts">
-import { onLaunch, onShow, onHide } from "@dcloudio/uni-app";
+import { onLaunch } from '@dcloudio/uni-app'
+import { loadSettings } from './utils/storage'
+import { store } from './utils/store'
+
 onLaunch(() => {
-  console.log("App Launch");
-});
-onShow(() => {
-  console.log("App Show");
-});
-onHide(() => {
-  console.log("App Hide");
-});
+  const settings = loadSettings()
+  store.gridWidth = settings.defaultGridWidth
+  store.gridHeight = settings.defaultGridHeight
+  store.colorCount = settings.defaultColorCount
+  store.showGridLines = settings.showGridLines
+})
 </script>
-<style></style>
+
+<style>
+page {
+  background: #FFF8E7;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 28rpx;
+  color: #333;
+}
+</style>
