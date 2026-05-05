@@ -1,9 +1,15 @@
 {
-	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+	"pages": [
 		{
 			"path": "pages/index/index",
 			"style": {
-				"navigationBarTitleText": "uni-app"
+				"navigationBarTitleText": "拼豆图纸"
+			}
+		},
+		{
+			"path": "pages/color-list/color-list",
+			"style": {
+				"navigationBarTitleText": "所需拼豆清单"
 			}
 		}
 	],
